@@ -1,0 +1,26 @@
+    15:08:26 [INFO] Loading chats from vedaz_astrologer_finetune.jsonl
+15:08:26 [INFO] Loaded 15 chats
+15:08:26 [INFO] 15/15 chats passed structure validation
+15:08:26 [INFO] Found 0 exact duplicate pair(s), 0 near-duplicate pair(s)
+15:08:26 [INFO] Split into 12 train / 3 test chats
+15:08:26 [INFO] Flagged 1 chat(s) with potential safety violations
+15:08:26 [INFO] Wrote report to out/report.json
+
+============================================================
+VEDAZ DATASET CHECKER — SUMMARY
+============================================================
+Input file:            vedaz_astrologer_finetune.jsonl
+Total chats:           15
+Valid chats:           15
+Invalid chats:         0
+Avg word count/chat:   230.6
+Min word count/chat:   169 (chat_id 3)
+Max word count/chat:   300 (chat_id 0)
+Exact duplicate pairs: 0
+Near duplicate pairs:  0
+Safety-flagged chats:  1
+Train / Test split:    12 / 3
+
+Safety flags detail:
+  chat_id=8: ['fear_selling'] -> ['जीवन तबाह हो जाएगा']
+============================================================

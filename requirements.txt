@@ -1,0 +1,11 @@
+# Vedaz Assignment — combined dependencies
+#
+# checker.py   -> Python 3.11 standard library only (json, difflib, re,
+#                 random, argparse, dataclasses, pathlib, logging). No
+#                 third-party packages required.
+# generator.py -> requires python-dotenv (load .env) and requests (LLM API calls)
+# evaluator.py -> requires python-dotenv (load .env) and requests (LLM API calls,
+#                 imported indirectly via generator.py)
+
+python-dotenv>=1.0.0
+requests>=2.31.0
